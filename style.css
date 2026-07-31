@@ -1,0 +1,30 @@
+#button{
+    background-color: rgb(106, 166, 198);
+    color: white;
+    width:100px;
+    border: solid 5px rgb(106, 166, 198);
+    border-radius: 10px;
+    height: 25px;
+}
+#ekh-biye{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+#images{
+   font-size: larger;
+}
+#overflow{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    overflow: scroll;
+    width: 600px;
+    height: 200px;
+    margin-left:70px ;
+
+}
+#images{
+    font-size: 100px;
+}
